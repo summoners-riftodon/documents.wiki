@@ -34,3 +34,7 @@ certbot-auto renew --force-renewal
 0 7 * * 2 /usr/bin/certbot-auto certificates >> /root/log/certbot.log 2>&1 && service nginx stop && /usr/bin/certbot-auto renew --force-renewal >> /root/log/certbot.log 2>&1 && service nginx start
 ```
 
+- 火曜日朝7時に自動更新（ダウンタイム数秒ほど）
+- certbot-auto 実行時に稀に certbot の更新が挟まったりする。nginx stop してから更新が始まったりするとダウンタイムが長くなるので、certbot-auto certificates で証明書一覧の出力兼更新確認などをしてから、nginx stop → 証明書更新 → nginx start を行う
+- ログは /root/log/certbot.log で見られる。証明書が更新できているかどうか、証明書の期限とかがわかるはず。
+- ログローテーションとかはしてない
