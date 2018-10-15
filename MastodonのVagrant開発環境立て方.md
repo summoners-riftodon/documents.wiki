@@ -57,3 +57,33 @@ sudo n 6.14.4
 ```
 
 これでnodeが6系になるので、`foreman start` したら動く。
+
+## PostgresQL
+
+```
+vagrant@mastodon:~$ psql --version
+psql (PostgreSQL) 9.5.14
+
+vagrant@mastodon:~$ psql -d mastodon_development
+psql (9.5.14)
+Type "help" for help.
+
+postgres-# \l
+                                       List of databases
+         Name         |  Owner   | Encoding |   Collate   |    Ctype    |   Access privileges
+----------------------+----------+----------+-------------+-------------+-----------------------
+ mastodon_development | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 |
+ mastodon_test        | vagrant  | UTF8     | en_US.UTF-8 | en_US.UTF-8 |
+ postgres             | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 |
+ template0            | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/postgres          +
+                      |          |          |             |             | postgres=CTc/postgres
+ template1            | postgres | UTF8     | en_US.UTF-8 | en_US.UTF-8 | =c/postgres          +
+                      |          |          |             |             | postgres=CTc/postgres
+(5 rows)
+
+mastodon_development=# \z
+-- テーブル一覧が見られる
+
+postgres-# \q
+vagrant@mastodon:~$
+```
