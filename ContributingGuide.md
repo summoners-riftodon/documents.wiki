@@ -33,3 +33,4 @@
 * 現在 summoners-riftodon で動いている mastodon のバージョンは `v2.5.2` です。
   * `summoners-riftodon/mastodon` の releases のバージョンを確認してください。
   * https://github.com/summoners-riftodon/mastodon/releases
+  * `sr<本家のバージョン>-<数字>` というリリースタグがついています。
