@@ -25,3 +25,9 @@
 # 絵文字を追加・更新などしたい場合
 
 * `app/javascript/mastodon/features/emoji/emoji.js` の `lolJson` が絵文字のデータです。ここを参考に追加・更新などしてください。
+
+# 動作確認方法について
+
+* 動作確認については、masotodon 本家のドキュメントを参考にしてください。
+  * https://github.com/tootsuite/mastodon
+* 現在 summoners-riftodon で動いている mastodon のバージョンは `v2.5.2` です。
